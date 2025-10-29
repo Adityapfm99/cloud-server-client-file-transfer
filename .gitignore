@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv*/
+
+# Distribution / packaging
+.Python
+dist/
+build/
+*.egg-info/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Test output
+*.out
+*.test
+
+# IDE/editor configs
+.vscode/
+.idea/
+*.swp
+
+# System files
+Thumbs.db
+
+# Python environment
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
