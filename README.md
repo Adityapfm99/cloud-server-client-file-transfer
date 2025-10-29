@@ -64,6 +64,15 @@ Downloaded file from 192.168.0.4:5001 to /Users/yourname/Documents/result_downlo
 ## Security
 - For production, add authentication and encryption (e.g., HTTPS, API keys).
 
+## Running Unit Tests
+To run all unit tests for both client and server, execute the following command from the project root:
+
+```bash
+python -m unittest discover -s test
+```
+
+This will automatically discover and run all tests in the `test/` directory.
+
 ## License
 MIT
 # cloud-server-client-file-transfer
